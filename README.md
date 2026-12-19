@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @Vaibhavbiyani
 - 👀 I’m interested in ... coding and making new apps 
-- 🌱 I’m currently studying ... in school 
+- 🌱 I’m currently studying ... in collage
 - 💞️ I’m looking to collaborate on ... 
 - 📫 How to reach me ... is to send me messages through my gmail id
 
